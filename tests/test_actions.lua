@@ -112,6 +112,13 @@ T["zoom_out stops at the configured minimum zoom"] = function()
     eq(last_ipc("gotoPage"), { "1", "960" })
 end
 
+T["zoom_in stops at the configured maximum zoom"] = function()
+    local buf = open_pdf({ max_zoom = 1.05 })
+    act(buf, "zoom_in", 20)
+    eq(state(buf).scale, 1.05)
+    eq(last_ipc("gotoPage"), { "1", "2016" })
+end
+
 T["zoom_reset renders at the window width again"] = function()
     local buf = open_pdf()
     act(buf, "zoom_in", 3)

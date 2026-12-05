@@ -106,7 +106,7 @@ M.actions = {
     end,
     zoom_in = function(buf)
         update(buf, function(st)
-            st.scale = st.scale + config.options.zoom_step
+            st.scale = math.min(config.options.max_zoom, st.scale + config.options.zoom_step)
         end)
     end,
     zoom_out = function(buf)
