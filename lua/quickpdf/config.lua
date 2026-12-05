@@ -24,6 +24,7 @@ M.defaults = {
     },
     zoom_step = 0.1,
     min_zoom = 0.2,
+    max_zoom = 5.0,
     pan_fraction = 0.25,
     winbar = true,
 }

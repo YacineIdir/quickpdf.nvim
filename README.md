@@ -107,6 +107,7 @@ require("quickpdf").setup({
     },
     zoom_step = 0.1,     -- zoom change per key press (0.1 = 10 %)
     min_zoom = 0.2,      -- lowest zoom allowed
+    max_zoom = 5.0,      -- highest zoom allowed
     pan_fraction = 0.25, -- share of the window moved per pan key press
     winbar = true,       -- show page and zoom in the winbar
 })
